@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", sans-serif;
+  --font-heading: "Nunito", sans-serif;
+  
+  --color-sky: #c8e8f5;
+  --color-sky2: #87ceeb;
+  --color-navy: #1b4e7a;
+  --color-green-dark: #2d6a2d;
+  --color-green: #4a8c3f;
+  --color-green-light: #7ab648;
+  --color-cream: #f5f0e0;
+  --color-gold: #d4a017;
+  --color-orange: #e8722a;
+}
+
+:root {
+  --sky: #c8e8f5;
+  --sky2: #87ceeb;
+  --navy: #1b4e7a;
+  --green-dark: #2d6a2d;
+  --green: #4a8c3f;
+  --green-light: #7ab648;
+  --cream: #f5f0e0;
+  --gold: #d4a017;
+  --orange: #e8722a;
+}
+
+@keyframes bounce2 {
+  0%, 100% { transform: translateY(0) rotate(-5deg); }
+  50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+@keyframes cloudMove {
+  0%, 100% { transform: translate(0); }
+  50% { transform: translate(20px, 10px); }
+}
+
+@keyframes leafFloat {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(15px) rotate(20deg); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+

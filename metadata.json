@@ -1,0 +1,6 @@
+{
+  "name": "Stella Maris Youth Day 2026",
+  "description": "Web app for Stella Maris Youth Day 2026 which features an interactive countdown, event challenges, registration flow, and detailed information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
